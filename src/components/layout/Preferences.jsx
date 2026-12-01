@@ -10,9 +10,9 @@ export default function Preferences() {
   const [theme, setTheme] = useState(() => {
     try {
       const saved = localStorage.getItem("mic-theme");
-      return ["light", "dark", "system"].includes(saved) ? saved : "system";
+      return ["light", "dark"].includes(saved) ? saved : "light";
     } catch {
-      return "system";
+      return "light";
     }
   });
   useEffect(() => {

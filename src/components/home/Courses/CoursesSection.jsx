@@ -10,7 +10,7 @@ export default function CoursesSection() {
   const [sectionRef, isVisible] = useScrollReveal({ threshold: 0 });
   const [category, setCategory] = useState("all");
   const matchingPrograms = programs.filter((program) => category === "all" || program.categoryId === category);
-  const visiblePrograms = matchingPrograms.slice(0, 4);
+  const visiblePrograms = matchingPrograms.slice(0, 5);
 
   return (
     <section

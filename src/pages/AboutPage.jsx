@@ -1,6 +1,7 @@
 import { t } from "../i18n/index.js";
 import PageHeader from "../components/common/PageHeader/PageHeader";
 import AboutStory from "../components/about/AboutStory/AboutStory";
+import Founder from "../components/about/Founder/Founder";
 import VisionMission from "../components/about/VisionMission/VisionMission";
 import AboutWhyUs from "../components/about/WhyUs/AboutWhyUs";
 import Milestones from "../components/about/Milestones/Milestones";
@@ -16,6 +17,7 @@ export default function AboutPage() {
         breadcrumbs={[{ label: t("من نحن") }]}
       />
       <AboutStory />
+      <Founder />
       <VisionMission />
       <AboutWhyUs />
       <Milestones />

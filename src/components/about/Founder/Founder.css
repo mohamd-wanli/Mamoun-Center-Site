@@ -1,0 +1,120 @@
+.founder-section {
+  background: var(--surface-soft);
+}
+
+.founder-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.8fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.founder-content p {
+  margin: 0 0 18px;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.95;
+}
+
+.founder-content .founder-intro {
+  color: var(--text-heading);
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+.founder-content p:last-child {
+  margin-bottom: 0;
+}
+
+.founder-portrait {
+  width: 100%;
+  max-width: 320px;
+  justify-self: center;
+  margin: 0;
+  padding: 30px 26px 26px;
+  background: linear-gradient(145deg, rgba(215, 166, 55, 0.08), transparent 55%), var(--surface-card);
+  border: 1px solid rgba(215, 166, 55, 0.35);
+  border-radius: 28px;
+  box-shadow: 0 20px 48px rgba(11, 33, 69, 0.16), inset 0 0 0 5px var(--surface-card), inset 0 0 0 6px rgba(215, 166, 55, 0.14);
+  text-align: center;
+}
+
+.founder-photo-frame {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 8px;
+  border-radius: 19px;
+  background: linear-gradient(135deg, #8c6424 0%, #f7df96 22%, #b68b39 43%, #ffe9aa 65%, #99702b 85%, #e8c873 100%);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22), inset 0 0 0 1px rgba(255, 237, 190, 0.7);
+}
+
+.founder-photo-frame::before,
+.founder-photo-frame::after {
+  content: "";
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  pointer-events: none;
+  border: 2px solid #d7b768;
+}
+
+.founder-photo-frame::before {
+  top: -7px;
+  left: -7px;
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: 25px 0 0 0;
+}
+
+.founder-photo-frame::after {
+  right: -7px;
+  bottom: -7px;
+  border-left: 0;
+  border-top: 0;
+  border-radius: 0 0 25px 0;
+}
+
+.founder-portrait img {
+  display: block;
+  width: 100%;
+  max-width: 227px;
+  height: auto;
+  margin: 0 auto;
+  border: 4px solid #142238;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(109, 74, 23, 0.65);
+}
+
+.founder-portrait figcaption {
+  display: grid;
+  gap: 8px;
+  margin-top: 26px;
+  line-height: 1.6;
+}
+
+.founder-portrait figcaption::before {
+  content: "";
+  width: 58px;
+  height: 2px;
+  margin: 0 auto 8px;
+  background: linear-gradient(90deg, transparent, #d7b768, transparent);
+}
+
+.founder-portrait strong {
+  color: var(--text-heading);
+  font-size: 1rem;
+}
+
+.founder-portrait span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .founder-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}

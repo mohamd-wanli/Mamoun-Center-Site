@@ -4,7 +4,9 @@ import ar from "./ar.json";
 import en from "./en.json";
 
 // The URL is the source of truth, including direct links and browser history.
-export const language = /^\/en(?:\/|$)/.test(window.location.pathname) ? "en" : "ar";
+export const language = /^\/en(?:\/|$)/.test(window.location.pathname)
+  ? "en"
+  : "ar";
 export const locale = language === "en" ? "en-GB" : "ar-SY";
 
 i18n.use(initReactI18next).init({

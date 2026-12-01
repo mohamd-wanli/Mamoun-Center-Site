@@ -20,11 +20,11 @@ import {
 import PageHeader from "../components/common/PageHeader/PageHeader";
 import { programs } from "../data/courses";
 import "./CourseDetailsPage.css";
+import CourseContent from "../components/courses/CourseContent.jsx";
 
 export default function CourseDetailsPage() {
   const { slug } = useParams();
 
-  // Find course by slug
   const program = programs.find((p) => p.slug === slug);
 
   const [activeUnit, setActiveUnit] = useState(0);
@@ -49,14 +49,12 @@ export default function CourseDetailsPage() {
     }, 800);
   };
 
-  // Other related courses
   const relatedPrograms = programs
     .filter((p) => p.id !== program.id)
     .slice(0, 3);
 
   return (
     <div className="course-details-page">
-      {/* Dynamic Header */}
       <PageHeader
         tag={t("برنامج تدريبي معتمد • {{value0}}", { value0: program.categoryLabel })}
         title={program.title}
@@ -69,16 +67,13 @@ export default function CourseDetailsPage() {
 
       <div className="container details-container">
         <div className="details-main-grid">
-          {/* Main Content Column */}
           <div className="details-content-col">
-            {/* Overview Card */}
             <div className="details-card">
               <h2 className="details-section-title">
                 <Sparkles size={20} className="title-icon" />
                  {t("نظرة عامة عن البرنامج")} </h2>
               <p className="details-overview-text">{program.description}</p>
 
-              {/* Fast Feature Chips */}
               <div className="details-feature-chips">
                 <div className="details-chip">
                   <Clock size={16} className="chip-ico" />
@@ -114,7 +109,6 @@ export default function CourseDetailsPage() {
               </div>
             </div>
 
-            {/* What you will learn */}
             {program.highlights && (
               <div className="details-card">
                 <h2 className="details-section-title">
@@ -133,7 +127,6 @@ export default function CourseDetailsPage() {
               </div>
             )}
 
-            {/* Syllabus Modules Accordion */}
             {program.syllabus && (
               <div className="details-card">
                 <h2 className="details-section-title">
@@ -184,22 +177,8 @@ export default function CourseDetailsPage() {
               </div>
             )}
 
-            {/* {program.careerOpportunities && (
-              <div className="details-card">
-                <h2 className="details-section-title">
-                  <Briefcase size={20} className="title-icon" />
-                  مجالات العمل والتوظيف بعد التخرج
-                </h2>
-                <div className="career-cards-grid">
-                  {program.careerOpportunities.map((career, i) => (
-                    <div key={i} className="career-pill-item">
-                      <div className="career-icon-box">✓</div>
-                      <span>{career}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )} */}
+            <CourseContent program={program} />
+
           </div>
 
           <aside className="details-sidebar-col">

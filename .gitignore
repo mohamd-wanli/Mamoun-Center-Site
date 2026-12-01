@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+scripts/course-source/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm

@@ -165,7 +165,7 @@ export default function Footer() {
 
               <li>
                 <Mail size={18} className="contact-icon" />
-                <span>info@mamouncom.com</span>
+                <a href="mailto:info@mamoun-mic.com">info@mamoun-mic.com</a>
               </li>
             </ul>
           </div>

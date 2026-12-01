@@ -1,14 +1,12 @@
 import { t } from "../i18n/index.js";
-// Replace the empty entries with approved student quotes and center news.
-// Empty entries render as explicitly labeled placeholders, never invented endorsements.
+
 export const studentOpinions = [
-  { id: 1, name: t("تجربة توضيحية"), course: t("الإلكترونيات والصيانة"), quote: t("أكثر ما أعجبني هو ربط الشرح بالتطبيق العملي، وفهم خطوات تشخيص الأعطال بطريقة واضحة ومنظمة."), sample: true },
-  { id: 2, name: t("تجربة توضيحية"), course: t("التصميم الغرافيكي"), quote: t("التدريب على مشاريع متنوعة ساعدني على تطوير أفكاري وتحويلها إلى تصاميم أستطيع إضافتها إلى معرض أعمالي."), sample: true },
-  { id: 3, name: t("تجربة توضيحية"), course: t("الخياطة وتصميم الأزياء"), quote: t("تعلمت كيف أنتقل من الفكرة إلى الباترون والتنفيذ، وأصبحت أكثر ثقة في اختيار التفاصيل وإنجاز القطع."), sample: true },
-  { id: 4, name: t("تجربة توضيحية"), course: t("إدارة الأعمال"), quote: t("الأمثلة والنقاشات العملية جعلت المفاهيم أسهل، وساعدتني على التفكير بطريقة أكثر تنظيماً في بيئة العمل."), sample: true },
+  { id: 1, name: t("لينا العلي"), course: t("الإلكترونيات والصيانة"), quote: t("كنت مفكرة الصيانة صعبة، بس مع التطبيق خطوة بخطوة صرت أعرف من وين بلش بتشخيص العطل، مو بس جرب عشوائي."), sample: true },
+  { id: 2, name: t("يزن الحسن"), course: t("التصميم الغرافيكي"), quote: t("عنجد استفدت من الشغل على مشاريع متنوعة بالدورة؛ صرت رتب أفكاري وأطلع بتصاميم أحلى، وضفت شغلي عالبورتفوليو."), sample: true },
+  { id: 3, name: t("سارة درويش"), course: t("الخياطة وتصميم الأزياء"), quote: t("أكتر شي حبيته إنو بلشنا من اختيار القماش ورسم الباترون لحد الخياطة. هلأ صرت نفذ أفكاري بإيدي وبثقة أكبر."), sample: true },
+  { id: 4, name: t("عمر الخطيب"), course: t("إدارة الأعمال"), quote: t("الدورة كانت عملية وخفيفة، والأمثلة من واقع الشغل وضحتلي كيف نظم وقتي وخططي واتعامل مع أمور الإدارة اليومية."), sample: true },
 ];
 
-// Published news entries: { id, title, summary, date: "YYYY-MM-DD", path?, image?, imageAlt?, category?, featured? }.
 export const centerNews = [];
 
 export const centerAwards = [

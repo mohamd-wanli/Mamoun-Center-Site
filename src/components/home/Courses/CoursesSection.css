@@ -443,7 +443,8 @@
 .home-course-filters button[aria-pressed="true"] { background: #0b2145; color: #fff; border-color: #0b2145; }
 .home-course-filters button:focus-visible { outline: 3px solid #b5821c; outline-offset: 3px; }
 .home-course-count { text-align: center; color: var(--text-muted); font-size: .875rem; margin: 0 0 22px; }
-.course-section .course-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.course-section .course-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .course-section .course-section-footer { margin-top: 28px; }
+@media (max-width: 1240px) { .course-section .course-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 1000px) { .course-section .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .course-section .course-grid { grid-template-columns: 1fr; } .course-section { padding-block: 40px; } }

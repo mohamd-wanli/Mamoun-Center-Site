@@ -72,6 +72,36 @@
   color: var(--text-heading);
 }
 
+.contact-alert-error {
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  color: var(--text-heading);
+  padding: 16px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 24px;
+  animation: fadeIn 0.4s ease;
+}
+
+.contact-alert-error strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.contact-alert-error p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-heading);
+}
+
+.contact-alert-error a {
+  text-decoration: underline;
+  font-weight: 700;
+}
+
 .alert-icon {
   color: var(--text-heading);
   flex-shrink: 0;

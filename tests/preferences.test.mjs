@@ -114,7 +114,7 @@ function boot({
   return { root, redirect };
 }
 
-test("theme boot respects explicit choice over system and handles unavailable storage", () => {
+test("theme boot defaults to light, respects explicit choice, and handles unavailable storage", () => {
   assert.equal(
     boot({ saved: { "mic-theme": "light" }, dark: true }).root.dataset.theme,
     "light",
@@ -123,7 +123,7 @@ test("theme boot respects explicit choice over system and handles unavailable st
     boot({ saved: { "mic-theme": "dark" }, dark: false }).root.dataset.theme,
     "dark",
   );
-  assert.equal(boot({ dark: true }).root.dataset.theme, "dark");
+  assert.equal(boot({ dark: true }).root.dataset.theme, "light");
   assert.equal(
     boot({ blocked: true, dark: false }).root.dataset.theme,
     "light",

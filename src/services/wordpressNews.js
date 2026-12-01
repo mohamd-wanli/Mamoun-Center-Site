@@ -1,5 +1,4 @@
 import { t } from "../i18n/index.js";
-// Only public, published content is requested. Never put credentials in this client.
 function plainText(html = "") {
   if (!html) return "";
   const document = new DOMParser().parseFromString(html, "text/html");
@@ -36,7 +35,6 @@ export async function fetchWordPressNews({ siteUrl, categorySlug = "news", signa
   }
 
   const categories = await request("categories", { slug: categorySlug, per_page: "1" });
-  // Never fall back to unrelated posts when the news category does not exist.
   if (!categories.length) return [];
   const posts = await request("posts", {
     categories: String(categories[0].id), status: "publish", per_page: "3",

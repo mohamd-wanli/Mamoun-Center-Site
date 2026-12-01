@@ -8,6 +8,7 @@ import {
   MessageSquare,
   Send,
   CheckCircle,
+  AlertCircle,
   MapPin,
   Clock,
   Sparkles,
@@ -28,18 +29,40 @@ export default function ContactFormSection() {
     message: "",
   });
 
-  const [status, setStatus] = useState("idle"); // 'idle' | 'submitting' | 'success'
+  const [status, setStatus] = useState("idle"); // 'idle' | 'submitting' | 'success' | 'error'
 
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus("submitting");
 
-    setTimeout(() => {
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/info@mamoun-mic.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name: formData.fullName,
+          phone: formData.phone,
+          email: formData.email || "—",
+          course: formData.course || "—",
+          message: formData.message,
+          _subject: `رسالة جديدة من موقع مركز المأمون - ${formData.fullName}`,
+          _template: "table",
+        }),
+      });
+
+      const data = await response.json();
+      if (!response.ok || (data.success !== true && data.success !== "true")) {
+        throw new Error("Form submission failed");
+      }
+
       setStatus("success");
       setFormData({
         fullName: "",
@@ -49,7 +72,9 @@ export default function ContactFormSection() {
         message: "",
       });
       setTimeout(() => setStatus("idle"), 6000);
-    }, 900);
+    } catch {
+      setStatus("error");
+    }
   };
 
   return (
@@ -83,6 +108,19 @@ export default function ContactFormSection() {
                 <strong> {t("تم استلام رسالتك بنجاح!")} </strong>
                 <p>
                    {t("شكراً لتواصلك معنا، سيقوم فريق المأمون بالرد عليك في أقرب وقت.")} </p>
+              </div>
+            </div>
+          )}
+
+          {status === "error" && (
+            <div className="contact-alert-error" role="alert">
+              <AlertCircle size={22} className="alert-icon" />
+              <div>
+                <strong>{t("تعذر إرسال الرسالة حالياً.")}</strong>
+                <p>
+                  {t("يرجى المحاولة مرة أخرى أو مراسلتنا مباشرة على")}{" "}
+                  <a href="mailto:info@mamoun-mic.com">info@mamoun-mic.com</a>
+                </p>
               </div>
             </div>
           )}

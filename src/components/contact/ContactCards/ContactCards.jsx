@@ -7,9 +7,17 @@ const contactMethods = [
   {
     icon: Phone,
     title: t("الاتصال الهاتفي المباشر"),
-    subtitle: t("فريق الاستقبال مستعد للإجابة على جميع استفساراتكم"),
+    subtitle: t("فريق الاستقبال مستعد للإجابة على جميع استفساراتكم (فكتوريا)"),
     primaryAction: "+0112245987",
     href: "tel:0112245987",
+    badge: t("متاح خلال أوقات الدوام"),
+  },
+  {
+    icon: Phone,
+    title: t("الاتصال الهاتفي المباشر"),
+    subtitle: t("فريق الاستقبال مستعد للإجابة على جميع استفساراتكم (حلبوني)"),
+    primaryAction: "+0112251366",
+    href: "tel:0112251366",
     badge: t("متاح خلال أوقات الدوام"),
   },
   {
@@ -26,8 +34,8 @@ const contactMethods = [
     icon: Mail,
     title: t("البريد الإلكتروني"),
     subtitle: t("للاستفسارات الرسمية، الشراكات والشهادات"),
-    primaryAction: "info@mamouncom.com",
-    href: "mailto:info@mamouncom.com",
+    primaryAction: "info@mamoun-mic.com",
+    href: "mailto:info@mamoun-mic.com",
     badge: t("دعم رسمي"),
   },
   {

@@ -16,9 +16,9 @@ export default function TopBar() {
                         <Phone size={13} />
                         <span>+963 11 123 4567</span>
                     </a>
-                    <a className="topbar-item" href="mailto:info@mamouncoc.com">
+                    <a className="topbar-item" href="mailto:info@mamoun-mic.com">
                         <Mail size={13} />
-                        <span>info@mamouncom.com</span>
+                        <span>info@mamoun-mic.com</span>
                     </a>
                 </div>
                 <div className="topbar-actions">

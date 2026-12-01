@@ -1,4 +1,5 @@
 import { t } from "../i18n/index.js";
+import { prioritizeCourses } from "./course-priority.js";
 import phoneImg from "../assets/images/phone.jfif";
 import carImg from "../assets/images/car.jfif";
 import elecmade from "../assets/images/الكهرباء الصناعية.jfif";
@@ -81,7 +82,7 @@ export const courseCategories = [
   { id: "business", label: t("إدارة الأعمال") },
 ];
 
-export const programs = [
+const coursePrograms = [
   {
     id: 6,
     slug: "basic-electronics",
@@ -3415,3 +3416,5 @@ export const programs = [
     ]
   },
 ];
+
+export const programs = prioritizeCourses(coursePrograms);
