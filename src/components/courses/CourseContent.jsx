@@ -47,6 +47,8 @@ function GalleryVideo({ item, title, index }) {
 
 export default function CourseContent({ program }) {
  const content=getCourseContent(program.slug);
+ const gallery=content?.images.length ? content.images : program.gallery || [];
+ const galleryTitle=content?.title || program.title;
  const faq=content?.faq || [
   {question:t('ما الذي سأتعلمه في هذه الدورة؟'),answer:program.description},
   {question:t('كم عدد ساعات التدريب؟'),answer:program.hours},
@@ -64,11 +66,11 @@ export default function CourseContent({ program }) {
   </section>}
   <section className="details-card">
    <h2 className="details-section-title"><Images size={20} className="title-icon" />{t('معرض الدورات السابقة')}</h2>
-   {content?.images.length ? <div className="course-gallery">{content.images.map((image,i)=>isVideoItem(image) ? (
-    <GalleryVideo key={image.src} item={image} title={content.title} index={i} />
+   {gallery.length ? <div className="course-gallery">{gallery.map((image,i)=>isVideoItem(image) ? (
+    <GalleryVideo key={image.src} item={image} title={galleryTitle} index={i} />
    ) : (
     <a key={image.src} href={image.src} target="_blank" rel="noopener noreferrer" aria-label={`${t('عرض الصورة')} ${i+1}`}>
-     <img src={image.src} alt={`${content.title} — ${i+1}`} loading="lazy" width="600" height="450" />
+     <img src={image.src} alt={`${galleryTitle} — ${i+1}`} loading="lazy" width="600" height="450" />
     </a>
    ))}</div> : <p className="course-empty">{t('لم تُنشر صور لهذه الدورة بعد.')}</p>}
   </section>

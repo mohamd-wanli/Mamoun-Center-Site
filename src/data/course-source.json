@@ -54,7 +54,14 @@
         "answer": "شهادة ICDL (International Computer Driving Licence) هي شهادة معترف بها دولياً ."
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/course-gallery/icdl1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/icdl2.jpg"
+      }
+    ],
     "testimonials": [
       {
         "name": "حنين الخضر",
@@ -120,7 +127,17 @@
         "answer": "نعم، يحصل المتدرب على شهادة معتمدة من المركز، يمكن استخدامها في ملفه المهني أو الأكاديمي."
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/course-gallery/محاسبة .jpg"
+      },
+      {
+        "src": "/images/course-gallery/محاسبة1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/محاسبة2.jpg"
+      }
+    ],
     "testimonials": [
       {
         "name": "حسن حسن",
@@ -184,11 +201,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/5841428528317451330-600x576.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5841428528317451330-600x576.jpg"
+        "src": "/images/course-gallery/محاسبة .jpg"
       },
       {
-        "src": "/images/course-gallery/calc.mp4"
+        "src": "/images/course-gallery/محاسبة1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/محاسبة2.jpg"
       }
     ],
     "testimonials": [
@@ -263,18 +282,6 @@
       {
         "src": "/images/course-gallery/download-600x600.png",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/download-600x600.png"
-      },
-      {
-        "src": "/images/course-gallery/5820960685574703973-3-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5820960685574703973-3-600x600.jpg"
-      },
-      {
-        "src": "/images/course-gallery/5820960685574703972-3-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5820960685574703972-3-600x600.jpg"
-      },
-      {
-        "src": "/images/course-gallery/5820960685574703970-3-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5820960685574703970-3-600x600.jpg"
       }
     ],
     "testimonials": [
@@ -759,23 +766,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/download-600x600.png",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/download-600x600.png"
+        "src": "/images/course-gallery/autocad1.jpg"
       },
       {
-        "src": "/images/course-gallery/5820960685574703973-3-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5820960685574703973-3-600x600.jpg"
-      },
-      {
-        "src": "/images/course-gallery/5820960685574703972-3-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5820960685574703972-3-600x600.jpg"
-      },
-      {
-        "src": "/images/course-gallery/5820960685574703970-3-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5820960685574703970-3-600x600.jpg"
-      },
-      {
-        "src": "/images/course-gallery/autocad.mp4"
+        "src": "/images/course-gallery/autocad2.jpg"
       }
     ],
     "testimonials": [
@@ -844,8 +838,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/5843666116084354134-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/5843666116084354134-600x600.jpg"
+        "src": "/images/course-gallery/ميكانيك.jpg"
+      },
+      {
+        "src": "/images/course-gallery/ميكانيك1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/ميكانيك2.jpg"
       }
     ],
     "testimonials": [
@@ -914,7 +913,16 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/elec.mp4"
+        "src": "/images/course-gallery/كهربا.jpg"
+      },
+      {
+        "src": "/images/course-gallery/كهربا1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/كهربا2.jpg"
+      },
+      {
+        "src": "/images/course-gallery/كهربا4.jpg"
       }
     ],
     "testimonials": [
@@ -981,7 +989,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/mecanic.mp4"
+        "src": "/images/course-gallery/ميكانيك.jpg"
+      },
+      {
+        "src": "/images/course-gallery/ميكانيك1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/ميكانيك2.jpg"
       }
     ],
     "testimonials": [
@@ -1049,7 +1063,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/cold.mp4"
+        "src": "/images/course-gallery/تكييف.jpg"
+      },
+      {
+        "src": "/images/course-gallery/تكييف1.jpg"
       }
     ],
     "testimonials": [
@@ -1266,8 +1283,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/481276306_1036884095138835_1337928900808974976_n-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/481276306_1036884095138835_1337928900808974976_n-600x600.jpg"
+        "src": "/images/course-gallery/الكترون.jpg"
+      },
+      {
+        "src": "/images/course-gallery/الكترون2.jpg"
       }
     ],
     "testimonials": [
@@ -1336,8 +1355,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/invertre.jpeg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/invertre.jpeg"
+        "src": "/images/course-gallery/invertre.jpeg"
+      },
+      {
+        "src": "/images/course-gallery/طباخ1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/طباخ2.jpg"
       }
     ],
     "testimonials": [
@@ -1409,11 +1433,6 @@
       }
     ],
     "images": [
-      {
-        "src": "/images/course-gallery/phoneh2.mp4",
-        "poster": "/images/course-gallery/photo_5868249924771105818_y-600x600.jpg"
-      },
-
       {
         "src": "/images/course-gallery/phoneh1.jpeg",
         "poster": "/images/course-gallery/phoneh1jpeg"
@@ -1492,8 +1511,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/474058875_1005917781568800_7974467809888552213_n-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/474058875_1005917781568800_7974467809888552213_n-600x600.jpg"
+        "src": "/images/course-gallery/plc1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/plc2.jpg"
       }
     ],
     "testimonials": [
@@ -1665,9 +1686,6 @@
       {
         "src": "/images/course-gallery/photo_5868249924771105821_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105821_y-600x600.jpg"
-      },
-      {
-        "src": "/images/course-gallery/plc3.mp4"
       }
     ],
     "testimonials": [
@@ -1856,14 +1874,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/1741801436383-1-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741801436383-1-600x600.jpg"
+        "src": "/images/course-gallery/hair3.jpeg"
       },
       {
-        "src": "/images/course-gallery/hair.MP4"
-      },
-      {
-        "src": "/images/course-gallery/hair2.MP4"
+        "src": "/images/course-gallery/حلاقة.jpg"
       }
     ],
     "testimonials": [
@@ -1932,12 +1946,7 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/1741773123317-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741773123317-600x600.jpg"
-      },
-      {
-        "src": "/images/course-gallery/1741792193407-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741792193407-600x600.jpg"
+        "src": "/images/course-gallery/hair3.jpeg"
       }
     ],
     "testimonials": [
@@ -2002,12 +2011,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/1741773123317-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741773123317-600x600.jpg"
+        "src": "/images/course-gallery/beauty.jpeg"
       },
       {
-        "src": "/images/course-gallery/1741792193407-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741792193407-600x600.jpg"
+        "src": "/images/course-gallery/مكياج.jpg"
       }
     ],
     "testimonials": [
@@ -2076,12 +2083,22 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/1741773123317-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741773123317-600x600.jpg"
+        "src": "/images/course-gallery/beauty.jpeg"
       },
       {
-        "src": "/images/course-gallery/1741792193407-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741792193407-600x600.jpg"
+        "src": "/images/course-gallery/nail.jpeg"
+      },
+      {
+        "src": "/images/course-gallery/skin.jpeg"
+      },
+      {
+        "src": "/images/course-gallery/skin2.jpeg"
+      },
+      {
+        "src": "/images/course-gallery/مكياج.jpg"
+      },
+      {
+        "src": "/images/course-gallery/مكياج1.jpg"
       }
     ],
     "testimonials": [
@@ -2153,12 +2170,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/1741773174799-1-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741773174799-1-600x600.jpg"
+        "src": "/images/course-gallery/خياطة.jpg"
       },
       {
-        "src": "/images/course-gallery/1741803769313-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741803769313-600x600.jpg"
+        "src": "/images/course-gallery/خياطة1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة2.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة3.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة4.jpg"
       }
     ],
     "testimonials": [
@@ -2215,12 +2239,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/1741773174799-1-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741773174799-1-600x600.jpg"
+        "src": "/images/course-gallery/خياطة.jpg"
       },
       {
-        "src": "/images/course-gallery/1741803769313-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741803769313-600x600.jpg"
+        "src": "/images/course-gallery/خياطة1.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة2.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة3.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة4.jpg"
       }
     ],
     "testimonials": [
@@ -2292,16 +2323,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/1741793070071-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741793070071-600x600.jpg"
+        "src": "/images/course-gallery/خياطة.jpg"
       },
       {
-        "src": "/images/course-gallery/storage_emulated_0_Android_data_com.miui_.gallery_cache_SecurityShare_1741773174789-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/storage_emulated_0_Android_data_com.miui_.gallery_cache_SecurityShare_1741773174789-600x600.jpg"
+        "src": "/images/course-gallery/خياطة1.jpg"
       },
       {
-        "src": "/images/course-gallery/1741793070091-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/1741793070091-600x600.jpg"
+        "src": "/images/course-gallery/خياطة2.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة3.jpg"
+      },
+      {
+        "src": "/images/course-gallery/خياطة4.jpg"
       }
     ],
     "testimonials": [
@@ -2377,16 +2411,17 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/482205428_1036884105138834_508608079254696171_n-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/482205428_1036884105138834_508608079254696171_n-600x600.jpg"
+        "src": "/images/course-gallery/رجالية.jpg"
+      },
+
+      {
+        "src": "/images/course-gallery/رجالية2.jpg"
       },
       {
-        "src": "/images/course-gallery/481470313_1036883711805540_1611171158003697322_n-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/481470313_1036883711805540_1611171158003697322_n-600x600.jpg"
+        "src": "/images/course-gallery/رجالية3.jpg"
       },
       {
-        "src": "/images/course-gallery/496003349_702665798982215_4094368195877532252_n-600x600.jpg",
-        "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/496003349_702665798982215_4094368195877532252_n-600x600.jpg"
+        "src": "/images/course-gallery/رجالية4.jpg"
       }
     ],
     "testimonials": [
@@ -2445,7 +2480,16 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/auto.mp4"
+        "src": "/images/course-gallery/اوتوترونك.jpg"
+      },
+      {
+        "src": "/images/course-gallery/اوتوترونك2.jpg"
+      },
+      {
+        "src": "/images/course-gallery/اوتوترونك3.jpg"
+      },
+      {
+        "src": "/images/course-gallery/اوتوترونك4.jpg"
       }
     ],
     "testimonials": []
