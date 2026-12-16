@@ -13,19 +13,19 @@ const stats = [
   {
     id: 2,
     icon: Users,
-    number: "1500+",
+    number: "50",
     title: t("طالب ومتدرب"),
   },
   {
     id: 3,
     icon: GraduationCap,
-    number: "50+",
+    number: "25+",
     title: t("مدرب ومدرس خبير"),
   },
   {
     id: 4,
     icon: MapPin,
-    number: "50+",
+    number: "25+",
     title: t("قاعات ومرافق حديثة"),
   },
   {

@@ -11,7 +11,7 @@ export default function HomeHighlights() {
           <header className="home-compact-heading">
             <span><Quote size={20} aria-hidden="true" />  {t("تجارب المتدربين")} </span>
             <h2 id="home-opinions-title"> {t("آراء طلابنا")} </h2>
-            {studentOpinions.some((opinion) => opinion.sample) && <p className="home-sample-note"> {t("نماذج توضيحية للعرض، وليست شهادات فعلية من طلاب.")} </p>}
+            {studentOpinions.some((opinion) => opinion.sample) && <p className="home-sample-note">  </p>}
           </header>
           <div className="home-opinions-grid">
             {studentOpinions.slice(0, 4).map((opinion) => (

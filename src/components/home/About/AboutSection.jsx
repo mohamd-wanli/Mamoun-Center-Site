@@ -1,11 +1,5 @@
 import { t } from "../../../i18n/index.js";
-import {
-  Users,
-  Trophy,
-  GraduationCap,
-  Globe,
-  ArrowLeft,
-} from "lucide-react";
+import { Users, Trophy, GraduationCap, Globe, ArrowLeft } from "lucide-react";
 import { Link } from "../../../i18n/navigation.jsx";
 import "./AboutSection.css";
 import useScrollReveal from "../../../hooks/useScrollReveal";
@@ -23,12 +17,17 @@ export default function AboutSection() {
         <div className="about-content">
           <span className="section-tag"> {t("من نحن")} </span>
           <h2 className="section-title">
-             {t("التميز في التعليم والتدريب")} <span className="section-title-accent">
+            {t("التميز في التعليم والتدريب")}{" "}
+            <span className="section-title-accent">
               {" "}
-               {t("وبناء الشخصية للمستقبل")} </span>
+              {t("وبناء الشخصية للمستقبل")}{" "}
+            </span>
           </h2>
           <p className="about-description">
-             {t("في مركز المأمون الدولي، نؤمن بتطوير متدربين واثقين ومؤهلين وقادرين على إحداث تأثير إيجابي في سوق العمل والمجتمع عبر أحدث المناهج المعتمدة والتدريب التطبيقي.")} </p>
+            {t(
+              "في مركز المأمون الدولي، نؤمن بتطوير متدربين واثقين ومؤهلين وقادرين على إحداث تأثير إيجابي في سوق العمل والمجتمع عبر أحدث المناهج المعتمدة والتدريب التطبيقي.",
+            )}{" "}
+          </p>
 
           <Link to="/about" className="about-btn">
             <span> {t("اعرف المزيد عنا")} </span>
@@ -51,8 +50,8 @@ export default function AboutSection() {
                 <GraduationCap size={20} />
               </div>
               <div className="quick-stat-info">
-                <strong>+1500</strong>
-                <span> {t("طالب ومتدرب سنوياً")} </span>
+                <strong>50</strong>
+                <span> {t("دورة تدريبية بمختلف المجالات")} </span>
               </div>
             </div>
 
