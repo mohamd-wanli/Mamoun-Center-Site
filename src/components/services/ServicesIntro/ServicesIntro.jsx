@@ -69,6 +69,7 @@ export default function ServicesIntro() {
                   src={campusImg1}
                   alt={t("بيئة التدريب في مركز المأمون")}
                   className="intro-img"
+                  loading="lazy"
                 />
                 <div className="visual-overlay" />
               </div>
@@ -78,6 +79,7 @@ export default function ServicesIntro() {
                   src={campusImg2}
                   alt="قاعات ورش العمل"
                   className="intro-img"
+                  loading="lazy"
                 />
               </div> */}
             </div>

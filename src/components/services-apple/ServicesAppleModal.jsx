@@ -58,6 +58,7 @@ export default function ServicesAppleModal({ service, onClose }) {
             src={service.image}
             alt={service.title}
             className="apple-modal-img"
+            loading="lazy"
           />
           <div className="apple-modal-hero-overlay" />
           <div className="apple-modal-hero-meta">

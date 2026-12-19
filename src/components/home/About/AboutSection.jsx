@@ -72,6 +72,7 @@ export default function AboutSection() {
             src={center}
             alt={t("حرم مركز المأمون الدولي")}
             className="about-image"
+            loading="lazy"
           />
         </div>
 

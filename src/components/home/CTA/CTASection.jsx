@@ -37,6 +37,7 @@ export default function CTASection() {
               src={studentsImg}
               alt={t("طلاب مركز المأمون الدولي")}
               className="cta-image"
+              loading="lazy"
             />
           </div>
         </div>

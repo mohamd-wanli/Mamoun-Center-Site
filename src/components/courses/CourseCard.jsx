@@ -13,7 +13,7 @@ const CourseCard = ({
   return (
     <div className="course-card" style={style}>
       <div className="course-card-image-wrap">
-        <img src={image} alt={title} className="course-card-image" />
+        <img src={image} alt={title} className="course-card-image" loading="lazy" />
         <div className="course-card-overlay" />
       </div>
       <div className="course-card-content">

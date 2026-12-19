@@ -50,6 +50,7 @@ export default function WorkLightboxModal({ project, onClose }) {
               src={project.image}
               alt={project.title}
               className="lightbox-img"
+              loading="lazy"
             />
             <div className="lightbox-media-badges">
               <span className="lightbox-cat-badge">

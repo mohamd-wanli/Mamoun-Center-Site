@@ -189,6 +189,7 @@ export default function CourseDetailsPage() {
                   src={program.image}
                   alt={program.title}
                   className="sidebar-img"
+                  loading="lazy"
                 />
                 <span className="sidebar-cert-badge">
                   <Award size={14} /> {program.certificate}
@@ -299,6 +300,7 @@ export default function CourseDetailsPage() {
                     src={item.image}
                     alt={item.title}
                     className="related-img"
+                    loading="lazy"
                   />
                   <div className="related-card-content">
                     <span className="related-category">{item.categoryLabel}</span>

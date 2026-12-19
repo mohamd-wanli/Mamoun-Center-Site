@@ -56,10 +56,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/icdl1.jpg"
+        "src": "../assets/images/course-gallery/icdl1.jpg"
       },
       {
-        "src": "/images/course-gallery/icdl2.jpg"
+        "src": "../assets/images/course-gallery/icdl2.jpg"
       }
     ],
     "testimonials": [
@@ -129,13 +129,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/محاسبة .jpg"
+        "src": "../assets/images/course-gallery/محاسبة .jpg"
       },
       {
-        "src": "/images/course-gallery/محاسبة1.jpg"
+        "src": "../assets/images/course-gallery/محاسبة1.jpg"
       },
       {
-        "src": "/images/course-gallery/محاسبة2.jpg"
+        "src": "../assets/images/course-gallery/محاسبة2.jpg"
       }
     ],
     "testimonials": [
@@ -201,13 +201,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/محاسبة .jpg"
+        "src": "../assets/images/course-gallery/محاسبة .jpg"
       },
       {
-        "src": "/images/course-gallery/محاسبة1.jpg"
+        "src": "../assets/images/course-gallery/محاسبة1.jpg"
       },
       {
-        "src": "/images/course-gallery/محاسبة2.jpg"
+        "src": "../assets/images/course-gallery/محاسبة2.jpg"
       }
     ],
     "testimonials": [
@@ -280,7 +280,7 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/download-600x600.png",
+        "src": "../assets/images/course-gallery/download-600x600.png",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/download-600x600.png"
       }
     ],
@@ -408,11 +408,11 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/program.jpeg",
+        "src": "../assets/images/course-gallery/program.jpeg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868293209451514228_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/program1.jpeg",
+        "src": "../assets/images/course-gallery/program1.jpeg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868293209451514230_y-600x600.jpg"
       }
     ],
@@ -479,11 +479,11 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/program.jpeg",
+        "src": "../assets/images/course-gallery/program.jpeg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/program.jpeg"
       },
       {
-        "src": "/images/course-gallery/program1.jpeg",
+        "src": "../assets/images/course-gallery/program1.jpeg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/program1.jpeg"
       }
     ],
@@ -546,7 +546,7 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/photo_5868293209451514224_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868293209451514224_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868293209451514224_y-600x600.jpg"
       }
     ],
@@ -607,11 +607,11 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/program.jpeg",
+        "src": "../assets/images/course-gallery/program.jpeg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/program.jpeg"
       },
       {
-        "src": "/images/course-gallery/program2.jpeg",
+        "src": "../assets/images/course-gallery/program2.jpeg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/program2.jpeg"
       }
     ],
@@ -687,15 +687,15 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/photo_5796679367139639971_x.jpg",
+        "src": "../assets/images/course-gallery/photo_5796679367139639971_x.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5796679367139639971_x.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_6019252165920539476_x-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_6019252165920539476_x-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_6019252165920539476_x-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_6019252165920539474_x-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_6019252165920539474_x-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_6019252165920539474_x-600x600.jpg"
       }
     ],
@@ -766,10 +766,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/autocad1.jpg"
+        "src": "../assets/images/course-gallery/autocad1.jpg"
       },
       {
-        "src": "/images/course-gallery/autocad2.jpg"
+        "src": "../assets/images/course-gallery/autocad2.jpg"
       }
     ],
     "testimonials": [
@@ -838,13 +838,15 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/ميكانيك.jpg"
+        "src": "../assets/images/course-gallery/ميكانيك.jpg"
       },
+    
       {
-        "src": "/images/course-gallery/ميكانيك1.jpg"
+        "src": "../assets/images/course-gallery/ميكانيك1.jpg"
       },
+   
       {
-        "src": "/images/course-gallery/ميكانيك2.jpg"
+        "src": "../assets/images/course-gallery/ميكانيك2.jpg"
       }
     ],
     "testimonials": [
@@ -913,16 +915,16 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/كهربا.jpg"
+        "src": "../assets/images/course-gallery/كهربا.jpg"
       },
       {
-        "src": "/images/course-gallery/كهربا1.jpg"
+        "src": "../assets/images/course-gallery/كهربا1.jpg"
       },
       {
-        "src": "/images/course-gallery/كهربا2.jpg"
+        "src": "../assets/images/course-gallery/كهربا2.jpg"
       },
       {
-        "src": "/images/course-gallery/كهربا4.jpg"
+        "src": "../assets/images/course-gallery/كهربا4.jpg"
       }
     ],
     "testimonials": [
@@ -989,13 +991,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/ميكانيك.jpg"
+        "src": "../assets/images/course-gallery/ميكانيك.jpg"
       },
       {
-        "src": "/images/course-gallery/ميكانيك1.jpg"
+        "src": "../assets/images/course-gallery/ميكانيك1.jpg"
       },
       {
-        "src": "/images/course-gallery/ميكانيك2.jpg"
+        "src": "../assets/images/course-gallery/ميكانيك2.jpg"
       }
     ],
     "testimonials": [
@@ -1063,10 +1065,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/تكييف.jpg"
+        "src": "../assets/images/course-gallery/تكييف.jpg"
       },
       {
-        "src": "/images/course-gallery/تكييف1.jpg"
+        "src": "../assets/images/course-gallery/تكييف1.jpg"
       }
     ],
     "testimonials": [
@@ -1202,19 +1204,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/photo_6039551319527768253_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_6039551319527768253_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_6039551319527768253_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_6039551319527768254_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_6039551319527768254_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_6039551319527768254_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_6039551319527768255_y-486x600.jpg",
+        "src": "../assets/images/course-gallery/photo_6039551319527768255_y-486x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_6039551319527768255_y-486x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_6039551319527768304_x.jpg",
+        "src": "../assets/images/course-gallery/photo_6039551319527768304_x.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_6039551319527768304_x.jpg"
       }
     ],
@@ -1283,10 +1285,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/الكترون.jpg"
+        "src": "../assets/images/course-gallery/الكترون.jpg"
       },
       {
-        "src": "/images/course-gallery/الكترون2.jpg"
+        "src": "../assets/images/course-gallery/الكترون2.jpg"
       }
     ],
     "testimonials": [
@@ -1355,13 +1357,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/invertre.jpeg"
+        "src": "../assets/images/course-gallery/invertre.jpeg"
       },
       {
-        "src": "/images/course-gallery/طباخ1.jpg"
+        "src": "../assets/images/course-gallery/طباخ1.jpg"
       },
       {
-        "src": "/images/course-gallery/طباخ2.jpg"
+        "src": "../assets/images/course-gallery/طباخ2.jpg"
       }
     ],
     "testimonials": [
@@ -1434,12 +1436,13 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/phoneh1.jpeg",
-        "poster": "/images/course-gallery/phoneh1jpeg"
+        "src": "../assets/images/course-gallery/phoneh1.jpeg",
+        "poster": "../assets/images/course-gallery/phoneh1.jpeg"
       },
+      
 
       {
-        "src": "/images/course-gallery/phoneh.jpeg",
+        "src": "../assets/images/course-gallery/phoneh.jpeg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105816_y-600x600.jpg"
       }
     ],
@@ -1511,10 +1514,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/plc1.jpg"
+        "src": "../assets/images/course-gallery/plc1.jpg"
       },
       {
-        "src": "/images/course-gallery/plc2.jpg"
+        "src": "../assets/images/course-gallery/plc2.jpg"
       }
     ],
     "testimonials": [
@@ -1584,23 +1587,23 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/photo_5868249924771105821_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105821_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105821_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_5868249924771105822_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105822_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105822_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_5868249924771105823_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105823_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105823_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_5868249924771105824_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105824_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105824_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/light.mp4"
+        "src": "../assets/images/course-gallery/light.mp4"
       }
     ],
     "testimonials": [
@@ -1672,19 +1675,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/photo_5868249924771105824_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105824_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105824_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_5868249924771105823_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105823_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105823_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_5868249924771105822_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105822_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105822_y-600x600.jpg"
       },
       {
-        "src": "/images/course-gallery/photo_5868249924771105821_y-600x600.jpg",
+        "src": "../assets/images/course-gallery/photo_5868249924771105821_y-600x600.jpg",
         "sourceUrl": "https://www.mamoun-mic.com/wp-content/uploads/2025/05/photo_5868249924771105821_y-600x600.jpg"
       }
     ],
@@ -1874,10 +1877,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/hair3.jpeg"
+        "src": "../assets/images/course-gallery/hair3.jpeg"
       },
       {
-        "src": "/images/course-gallery/حلاقة.jpg"
+        "src": "../assets/images/course-gallery/حلاقة.jpg"
       }
     ],
     "testimonials": [
@@ -1946,7 +1949,7 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/hair3.jpeg"
+        "src": "../assets/images/course-gallery/hair3.jpeg"
       }
     ],
     "testimonials": [
@@ -2011,10 +2014,10 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/beauty.jpeg"
+        "src": "../assets/images/course-gallery/beauty.jpeg"
       },
       {
-        "src": "/images/course-gallery/مكياج.jpg"
+        "src": "../assets/images/course-gallery/مكياج.jpg"
       }
     ],
     "testimonials": [
@@ -2083,22 +2086,22 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/beauty.jpeg"
+        "src": "../assets/images/course-gallery/beauty.jpeg"
       },
       {
-        "src": "/images/course-gallery/nail.jpeg"
+        "src": "../assets/images/course-gallery/nail.jpeg"
       },
       {
-        "src": "/images/course-gallery/skin.jpeg"
+        "src": "../assets/images/course-gallery/skin.jpeg"
       },
       {
-        "src": "/images/course-gallery/skin2.jpeg"
+        "src": "../assets/images/course-gallery/skin2.jpeg"
       },
       {
-        "src": "/images/course-gallery/مكياج.jpg"
+        "src": "../assets/images/course-gallery/مكياج.jpg"
       },
       {
-        "src": "/images/course-gallery/مكياج1.jpg"
+        "src": "../assets/images/course-gallery/مكياج1.jpg"
       }
     ],
     "testimonials": [
@@ -2170,19 +2173,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/خياطة.jpg"
+        "src": "../assets/images/course-gallery/خياطة.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة1.jpg"
+        "src": "../assets/images/course-gallery/خياطة1.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة2.jpg"
+        "src": "../assets/images/course-gallery/خياطة2.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة3.jpg"
+        "src": "../assets/images/course-gallery/خياطة3.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة4.jpg"
+        "src": "../assets/images/course-gallery/خياطة4.jpg"
       }
     ],
     "testimonials": [
@@ -2239,19 +2242,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/خياطة.jpg"
+        "src": "../assets/images/course-gallery/خياطة.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة1.jpg"
+        "src": "../assets/images/course-gallery/خياطة1.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة2.jpg"
+        "src": "../assets/images/course-gallery/خياطة2.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة3.jpg"
+        "src": "../assets/images/course-gallery/خياطة3.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة4.jpg"
+        "src": "../assets/images/course-gallery/خياطة4.jpg"
       }
     ],
     "testimonials": [
@@ -2323,19 +2326,19 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/خياطة.jpg"
+        "src": "../assets/images/course-gallery/خياطة.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة1.jpg"
+        "src": "../assets/images/course-gallery/خياطة1.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة2.jpg"
+        "src": "../assets/images/course-gallery/خياطة2.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة3.jpg"
+        "src": "../assets/images/course-gallery/خياطة3.jpg"
       },
       {
-        "src": "/images/course-gallery/خياطة4.jpg"
+        "src": "../assets/images/course-gallery/خياطة4.jpg"
       }
     ],
     "testimonials": [
@@ -2411,17 +2414,17 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/رجالية.jpg"
+        "src": "../assets/images/course-gallery/رجالية.jpg"
       },
 
       {
-        "src": "/images/course-gallery/رجالية2.jpg"
+        "src": "../assets/images/course-gallery/رجالية2.jpg"
       },
       {
-        "src": "/images/course-gallery/رجالية3.jpg"
+        "src": "../assets/images/course-gallery/رجالية3.jpg"
       },
       {
-        "src": "/images/course-gallery/رجالية4.jpg"
+        "src": "../assets/images/course-gallery/رجالية4.jpg"
       }
     ],
     "testimonials": [
@@ -2480,16 +2483,16 @@
     ],
     "images": [
       {
-        "src": "/images/course-gallery/اوتوترونك.jpg"
+        "src": "../assets/images/course-gallery/اوتوترونك.jpg"
       },
       {
-        "src": "/images/course-gallery/اوتوترونك2.jpg"
+        "src": "../assets/images/course-gallery/اوتوترونك2.jpg"
       },
       {
-        "src": "/images/course-gallery/اوتوترونك3.jpg"
+        "src": "../assets/images/course-gallery/اوتوترونك3.jpg"
       },
       {
-        "src": "/images/course-gallery/اوتوترونك4.jpg"
+        "src": "../assets/images/course-gallery/اوتوترونك4.jpg"
       }
     ],
     "testimonials": []

@@ -3,7 +3,7 @@ import { Link } from "../../../i18n/navigation.jsx";
 import { Play, Award, ArrowLeft, Sparkles, CheckCircle2 } from "lucide-react";
 import { useState, useEffect } from "react";
 import "./HeroSection.css";
-import hero from "../../../assets/images/hrco.png";
+import hero from "../../../assets/images/newhero4.png";
 import FloatingParticles from "../../common/FloatingParticles";
 
 export default function HeroSection() {
@@ -84,17 +84,17 @@ export default function HeroSection() {
             </div>
           </div>
         </div>
+      </div>
 
-        <div className="hero-badge-wrap">
-          <div className="hero-badge">
-            <span className="hero-badge-icon">
-              <Award size={26} strokeWidth={2} />
-            </span>
-            <span className="hero-badge-text">
-              <strong> {t("إرث من التميز والريادة")} </strong>
-              <small> {t("أكثر من 60 عاماً من بناء الكفاءات")} </small>
-            </span>
-          </div>
+      <div className="hero-badge-wrap">
+        <div className="hero-badge">
+          <span className="hero-badge-icon">
+            <Award size={16} strokeWidth={2} />
+          </span>
+          <span className="hero-badge-text">
+            <strong> {t("إرث من التميز والريادة")} </strong>
+            <small> {t("أكثر من 60 عاماً من بناء الكفاءات")} </small>
+          </span>
         </div>
       </div>
     </section>

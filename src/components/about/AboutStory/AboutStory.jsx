@@ -68,6 +68,7 @@ export default function AboutStory() {
               src={campusImg}
               alt={t("بيئة التدريب في مركز المأمون الدولي")}
               className="story-main-img"
+              loading="lazy"
             />
             <div className="experience-badge">
               <div className="badge-icon">

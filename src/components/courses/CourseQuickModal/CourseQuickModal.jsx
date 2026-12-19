@@ -50,6 +50,7 @@ export default function CourseQuickModal({ program, onClose }) {
             src={program.image}
             alt={program.title}
             className="modal-banner-img"
+            loading="lazy"
           />
           <div className="modal-banner-gradient" />
           <div className="modal-banner-badges">

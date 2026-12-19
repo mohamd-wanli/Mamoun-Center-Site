@@ -53,7 +53,7 @@ export default function Footer() {
           <div className="footer-col footer-col-brand">
             <div className="footer-brand">
               <span className="footer-brand-logo">
-                <img src="/mic.png" alt={t("شعار المركز")} />
+                <img src="/mic.png" alt={t("شعار المركز")} loading="lazy" />
               </span>
               <div className="footer-brand-text">
                 <h3> {t("مركز المأمون الدولي")} </h3>

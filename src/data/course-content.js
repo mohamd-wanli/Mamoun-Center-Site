@@ -1,5 +1,19 @@
 import sources from './course-source.json';
 
+const galleryAssets = import.meta.glob(
+ '../assets/images/course-gallery/*.{jpg,jpeg,png,webp,jfif,gif,mp4,MP4,webm,ogg}',
+ {
+  eager: true,
+  import: 'default',
+ },
+);
+
+const resolveAsset = (assetPath) => {
+ if (!assetPath) return assetPath;
+ const key = assetPath.replace(/^\/images\/course-gallery\//, '../assets/images/course-gallery/');
+ return galleryAssets[key] || assetPath;
+};
+
 // Parent-program matches are explicitly labelled in the UI; they do not replace
 // the existing module syllabus, hours, or course-specific description.
 export const courseSourceMap = {
@@ -25,5 +39,15 @@ export const courseSourceMap = {
 
 export function getCourseContent(slug) {
  const match=courseSourceMap[slug];
- return match ? {...sources[match[0]], parentProgram: Boolean(match[1])} : null;
+ if(!match) return null;
+ const source=sources[match[0]];
+ return {
+  ...source,
+  images:(source.images||[]).map((image)=>({
+   ...image,
+   src:resolveAsset(image.src),
+   ...(image.poster ? { poster:resolveAsset(image.poster) } : {}),
+  })),
+  parentProgram: Boolean(match[1]),
+ };
 }
