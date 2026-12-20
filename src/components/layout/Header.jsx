@@ -30,26 +30,33 @@ export default function Header() {
   }, []);
 
   useEffect(() => {
-    const onKey = (e) => { if (e.key === "Escape") closeMenu(); };
+    const onKey = (e) => {
+      if (e.key === "Escape") closeMenu();
+    };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [closeMenu]);
 
   useEffect(() => {
-    const onResize = () => { if (window.innerWidth > 1024) closeMenu(); };
+    const onResize = () => {
+      if (window.innerWidth > 1024) closeMenu();
+    };
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, [closeMenu]);
 
   useEffect(() => {
     document.body.style.overflow = isMenuOpen ? "hidden" : "";
-    return () => { document.body.style.overflow = ""; };
+    return () => {
+      document.body.style.overflow = "";
+    };
   }, [isMenuOpen]);
 
   return (
-    <header className={`mic-header${isScrolled ? " mic-header--scrolled" : ""}`}>
+    <header
+      className={`mic-header${isScrolled ? " mic-header--scrolled" : ""}`}
+    >
       <div className="container inner-header">
-
         <Link
           to="/"
           className="brand"
@@ -118,11 +125,7 @@ export default function Header() {
       </div>
 
       {isMenuOpen && (
-        <div
-          className="nav-backdrop"
-          onClick={closeMenu}
-          aria-hidden="true"
-        />
+        <div className="nav-backdrop" onClick={closeMenu} aria-hidden="true" />
       )}
     </header>
   );

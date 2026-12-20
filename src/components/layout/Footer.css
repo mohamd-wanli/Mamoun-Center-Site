@@ -12,7 +12,7 @@
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1.2fr ;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
   gap: 36px;
   align-items: flex-start;
 }
@@ -31,15 +31,15 @@
 }
 
 .footer-brand-logo {
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  border: 1.5px solid var(--color-accent, #d7a637);
+  width: 66px;
+  height: 66px;
+  /* border-radius: 50%;
+  border: 1.5px solid var(--color-accent, #d7a637); */
   padding: 4px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(var(--surface-rgb), 0.06);
+  /* background: rgba(var(--surface-rgb), 0.06); */
   flex-shrink: 0;
 }
 
