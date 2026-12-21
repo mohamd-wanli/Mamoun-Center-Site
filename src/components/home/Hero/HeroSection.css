@@ -1,6 +1,6 @@
 .hero {
   position: relative;
-  min-height: clamp(530px, 70vh, 600px);
+  min-height: clamp(510px, 70vh, 600px);
   padding-top: 32px;
   padding-bottom: 48px;
   display: flex;
