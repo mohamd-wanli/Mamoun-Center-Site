@@ -18,12 +18,13 @@ import {
   Users,
 } from "lucide-react";
 import PageHeader from "../components/common/PageHeader/PageHeader";
-import { programs } from "../data/courses";
+import useWordPressCourses from "../hooks/useWordPressCourses";
 import "./CourseDetailsPage.css";
 import CourseContent from "../components/courses/CourseContent.jsx";
 
 export default function CourseDetailsPage() {
   const { slug } = useParams();
+  const programs = useWordPressCourses();
 
   const program = programs.find((p) => p.slug === slug);
 

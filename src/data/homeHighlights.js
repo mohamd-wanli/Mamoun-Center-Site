@@ -40,35 +40,40 @@ export const studentOpinions = [
 ];
 
 export const centerNews = [];
-
+import award1 from "../assets/images/awards/award-1.jpg";
+import award2 from "../assets/images/awards/award-2.jpg";
+import award3 from "../assets/images/awards/award-3.jpg";
+import award4 from "../assets/images/awards/award-4.jpg";
+import award5 from "../assets/images/awards/award-5.jpg";
+import award6 from "../assets/images/awards/award-6.jpg";
 export const centerAwards = [
   {
-    image: "award-1.jpg",
+    image: award1,
     title: t("درع جامعة أدنبرة"),
     detail: t("اسكتلندا · 2004"),
   },
   {
-    image: "award-2.jpg",
+    image: award2,
     title: t("الجائزة الدولية للتميز وبرستيج الأعمال"),
     detail: t("نيويورك · 2007"),
   },
   {
-    image: "award-3.jpg",
+    image: award3,
     title: t("الجائزة الذهبية الأمريكية للجودة"),
     detail: t("نيويورك · 1998"),
   },
   {
-    image: "award-4.jpg",
+    image: award4,
     title: t("الجائزة العالمية الألفية للتميز"),
     detail: t("مدريد · 2000"),
   },
   {
-    image: "award-5.jpg",
+    image: award5,
     title: t("درع جامعة سندرلاند البريطانية"),
     detail: t("المملكة المتحدة · 2001"),
   },
   {
-    image: "award-6.jpg",
+    image: award6,
     title: t("درع معهد تكنولوجيا المعلومات"),
     detail: t("مركز المعلومات واتخاذ القرار · مصر"),
   },

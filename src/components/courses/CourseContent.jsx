@@ -59,9 +59,11 @@ function GalleryVideo({ item, title, index }) {
 
 export default function CourseContent({ program }) {
   const content = getCourseContent(program.slug);
-  const gallery = content?.images.length
-    ? content.images
-    : program.gallery || [];
+  const gallery = program.wpGallery?.length
+    ? program.wpGallery
+    : content?.images.length
+      ? content.images
+      : program.gallery || [];
   const galleryTitle = content?.title || program.title;
   const faq = content?.faq || [
     {

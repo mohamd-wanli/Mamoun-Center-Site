@@ -7,9 +7,10 @@ import CoursesCatalog from "../components/courses/CoursesCatalog/CoursesCatalog"
 import LearningJourney from "../components/courses/LearningJourney/LearningJourney";
 import CourseQuickModal from "../components/courses/CourseQuickModal/CourseQuickModal";
 import CTASection from "../components/home/CTA/CTASection";
-import { programs } from "../data/courses";
+import useWordPressCourses from "../hooks/useWordPressCourses";
 
 export default function CoursesPage() {
+  const programs = useWordPressCourses();
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [sortBy, setSortBy] = useState("featured");
@@ -47,7 +48,7 @@ export default function CoursesPage() {
     }
 
     return result;
-  }, [searchQuery, selectedCategory, sortBy]);
+  }, [programs, searchQuery, selectedCategory, sortBy]);
 
   return (
     <>

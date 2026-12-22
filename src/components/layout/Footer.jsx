@@ -53,7 +53,11 @@ export default function Footer() {
           <div className="footer-col footer-col-brand">
             <div className="footer-brand">
               <span className="footer-brand-logo">
-                <img src="/mic.png" alt={t("شعار المركز")} loading="lazy" />
+                <img
+                  src={`${import.meta.env.BASE_URL}mic.png`}
+                  alt={t("شعار المركز")}
+                  loading="lazy"
+                />
               </span>
               <div className="footer-brand-text">
                 <h3> {t("مركز المأمون الدولي")} </h3>
@@ -61,7 +65,10 @@ export default function Footer() {
               </div>
             </div>
             <p className="footer-tagline">
-               {t("نلهم العقول، نصنع المستقبل. بيئة تدريبية وتعليمية متكاملة تهدف إلى تنمية المهارات الأكاديمية والمهنية.")} </p>
+              {t(
+                "نلهم العقول، نصنع المستقبل. بيئة تدريبية وتعليمية متكاملة تهدف إلى تنمية المهارات الأكاديمية والمهنية.",
+              )}{" "}
+            </p>
             <div className="footer-socials">
               <a
                 href="https://www.facebook.com/MamounInternationalCenter"
@@ -194,8 +201,7 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
-          <p>
-             {t("© 2026 مركز المأمون الدولي. جميع الحقوق محفوظة.")} </p>
+          <p>{t("© 2026 مركز المأمون الدولي. جميع الحقوق محفوظة.")} </p>
         </div>
       </div>
     </footer>

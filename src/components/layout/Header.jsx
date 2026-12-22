@@ -64,7 +64,10 @@ export default function Header() {
           onClick={closeMenu}
         >
           <span className="brand-mark">
-            <img src="/mic.png" alt={t("شعار المركز")} />
+            <img
+              src={`${import.meta.env.BASE_URL}mic.png`}
+              alt={t("شعار المركز")}
+            />{" "}
           </span>
           <span className="brand-name">{t("مركز المأمون الدولي")}</span>
         </Link>

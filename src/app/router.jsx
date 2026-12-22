@@ -1,3 +1,4 @@
+
 import { createBrowserRouter } from "react-router-dom";
 
 import SiteLayout from "../components/layout/SiteLayout";
@@ -10,7 +11,6 @@ import StudentWorkPage from "../pages/StudentWorkPage";
 import ContactPage from "../pages/ContactPage";
 import NotFoundPage from "../pages/NotFoundPage";
 
-
 const pages = [
   { index: true, element: <HomePage /> },
   { path: "about", element: <AboutPage /> },
@@ -21,7 +21,30 @@ const pages = [
   { path: "contact", element: <ContactPage /> },
   { path: "*", element: <NotFoundPage /> },
 ];
-export const router = createBrowserRouter([
-  { path: "/en", element: <SiteLayout />, children: pages },
-  { path: "/", element: <SiteLayout />, children: pages },
-]);
+
+const assetBase = import.meta.env.BASE_URL.replace(/\/+$/, "");
+
+const isPreview =
+  assetBase &&
+  (window.location.pathname === assetBase ||
+    window.location.pathname.startsWith(`${assetBase}/`));
+
+const basename = isPreview ? assetBase : "/";
+
+export const router = createBrowserRouter(
+  [
+    {
+      path: "/en",
+      element: <SiteLayout />,
+      children: pages,
+    },
+    {
+      path: "/",
+      element: <SiteLayout />,
+      children: pages,
+    },
+  ],
+  {
+    basename,
+  }
+);

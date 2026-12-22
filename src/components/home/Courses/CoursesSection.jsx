@@ -2,13 +2,15 @@ import { t } from "../../../i18n/index.js";
 import { useState } from "react";
 import { Link } from "../../../i18n/navigation.jsx";
 import "./CoursesSection.css";
-import { programs, courseCategories } from "../../../data/courses.js";
+import { courseCategories } from "../../../data/courses.js";
+import useWordPressCourses from "../../../hooks/useWordPressCourses.js";
 import CourseGrid from "../../courses/CourseGrid";
 import useScrollReveal from "../../../hooks/useScrollReveal";
 
 export default function CoursesSection() {
   const [sectionRef, isVisible] = useScrollReveal({ threshold: 0 });
   const [category, setCategory] = useState("all");
+  const programs = useWordPressCourses();
   const matchingPrograms = programs.filter((program) => category === "all" || program.categoryId === category);
   const visiblePrograms = matchingPrograms.slice(0, 5);
 
