@@ -72,10 +72,10 @@ function mapWordPressCourse(post, index) {
     categoryLabel: VALID_CATEGORIES.get(categoryId),
     department: acf.department || VALID_CATEGORIES.get(categoryId),
     badge: acf.badge || t("دورة تدريبية"),
-    title: plainText(post.title?.rendered) || `${t("دورة تدريبية")} ${index + 1}`,
+    title:
+      plainText(post.title?.rendered) || `${t("دورة تدريبية")} ${index + 1}`,
     subtitle: acf.subtitle || "",
-    description:
-      summary.length > 260 ? `${summary.slice(0, 257)}…` : summary,
+    description: summary.length > 260 ? `${summary.slice(0, 257)}…` : summary,
     image: publicUrl(media?.source_url),
     hours: acf.hours || t("ساعات مرنة"),
     level: acf.level || t("متعدد المستويات"),
@@ -110,6 +110,7 @@ export async function fetchWordPressCourses({
     url.search = new URLSearchParams(params).toString();
     const response = await fetch(url, {
       signal,
+      cache: "no-store",
       credentials: "omit",
       headers: { Accept: "application/json" },
     });
@@ -124,29 +125,42 @@ export async function fetchWordPressCourses({
   }
 
   // 1. Prefer a dedicated "courses" Custom Post Type if registered in WordPress
+  // 1. Try the dedicated Courses Custom Post Type
+  let cptPosts = [];
+
   try {
-    const cptPosts = await request("courses", {
+    cptPosts = await request("courses", {
       status: "publish",
       per_page: "100",
       _embed: "wp:featuredmedia",
     });
-    return cptPosts
-      .filter((post) => post.status === "publish")
-      .map(mapWordPressCourse);
   } catch {
-    // 2. Fallback to standard WordPress Posts under the "courses" category
+    // CPT endpoint unavailable; continue to regular WordPress Posts
   }
 
+  const publishedCptPosts = cptPosts.filter(
+    (post) => post.status === "publish",
+  );
+
+  // Use the CPT only if it actually contains published courses
+  if (publishedCptPosts.length > 0) {
+    return publishedCptPosts.map(mapWordPressCourse);
+  }
+
+  // 2. Fall back to regular WordPress Posts
   const categories = await request("categories", {
     slug: categorySlug,
     per_page: "1",
   });
+
   if (!categories.length) return [];
 
   const posts = await request("posts", {
     categories: String(categories[0].id),
     status: "publish",
     per_page: "100",
+    orderby: "date",
+    order: "desc",
     _embed: "wp:featuredmedia",
   });
 

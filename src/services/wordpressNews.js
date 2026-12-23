@@ -35,7 +35,7 @@ export async function fetchWordPressNews({
     url.search = new URLSearchParams(params).toString();
     const response = await fetch(url, {
       signal,
-        cache: "no-store",
+      cache: "no-store",
       credentials: "omit",
       headers: { Accept: "application/json" },
     });
