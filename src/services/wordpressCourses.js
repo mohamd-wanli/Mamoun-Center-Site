@@ -55,11 +55,85 @@ const VALID_CATEGORIES = new Map([
   ["beauty", t("تجميل وحلاقة")],
   ["media", t("تصوير ومونتاج")],
 ]);
+// Convert textarea lines into clean arrays
+function parseLines(value) {
+  if (Array.isArray(value)) return value;
+
+  if (typeof value !== "string" || !value.trim()) {
+    return [];
+  }
+
+  return value
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter(Boolean);
+}
+
+// Convert syllabus textarea into React syllabus objects
+function parseSyllabus(value) {
+  return parseLines(value)
+    .map((line) => {
+      const parts = line.split("|").map((part) => part.trim());
+
+      if (parts.length < 2) return null;
+
+      const [unit, title, topicsText = ""] = parts;
+
+      const topics = topicsText
+        .split(";")
+        .map((topic) => topic.trim())
+        .filter(Boolean);
+
+      return {
+        unit,
+        title,
+        topics,
+      };
+    })
+    .filter(Boolean);
+}
+
+// Parse FAQ: Question || Answer
+function parseFaq(value) {
+  return parseLines(value)
+    .map((line) => {
+      const separator = line.indexOf("||");
+
+      if (separator === -1) {
+        return {
+          question: t("سؤال شائع"),
+          answer: line.trim(),
+        };
+      }
+
+      return {
+        question: line.slice(0, separator).trim(),
+        answer: line.slice(separator + 2).trim(),
+      };
+    })
+    .filter((item) => item.question && item.answer);
+}
+
+// Parse testimonials: Name || Review
+function parseTestimonials(value) {
+  return parseLines(value)
+    .map((line) => {
+      const separator = line.indexOf("||");
+
+      if (separator === -1) return null;
+
+      return {
+        name: line.slice(0, separator).trim(),
+        quote: line.slice(separator + 2).trim(),
+      };
+    })
+    .filter((item) => item?.name && item?.quote);
+}
 
 function mapWordPressCourse(post, index) {
   const media = post._embedded?.["wp:featuredmedia"]?.[0];
   const acf = post.acf || {};
-  const fullContent = plainText(post.content?.rendered);
+
   const slug = post.slug || `wp-course-${post.id}`;
 
   const categoryId = VALID_CATEGORIES.has(acf.category_id)
@@ -69,22 +143,24 @@ function mapWordPressCourse(post, index) {
   const summary =
     plainText(post.excerpt?.rendered) || plainText(post.content?.rendered);
 
+  const fullContent = plainText(post.content?.rendered);
+
   const hours = acf.hours || t("ساعات مرنة");
 
   return {
     id: `wp-${post.id}`,
     slug,
-    fullContent,
 
-    // React course detail route
+    // React details page
     path: `/courses/${slug}`,
 
+    // Category
     categoryId,
     categoryLabel: VALID_CATEGORIES.get(categoryId),
     department: acf.department || VALID_CATEGORIES.get(categoryId),
 
+    // Basic information
     badge: acf.badge || t("دورة تدريبية"),
-
     title:
       plainText(post.title?.rendered) || `${t("دورة تدريبية")} ${index + 1}`,
 
@@ -92,27 +168,31 @@ function mapWordPressCourse(post, index) {
 
     description: summary.length > 260 ? `${summary.slice(0, 257)}…` : summary,
 
-    image: publicUrl(media?.source_url),
+    fullContent,
 
+    // Images
+    image: publicUrl(media?.source_url),
+    wpGallery: extractGalleryMedia(post.content?.rendered),
+
+    // Training information
     duration: acf.duration || hours,
     hours,
     level: acf.level || t("متعدد المستويات"),
     certificate: acf.certificate || t("شهادة معتمدة من المركز"),
-
     practicalPercentage: acf.practical_percentage || "100%",
 
+    // Ratings
     rating: Number(acf.rating) || 4.8,
     reviewsCount: Number(acf.reviews_count) || 0,
 
-    highlights: Array.isArray(acf.highlights) ? acf.highlights : [],
+    // Structured course information
+    highlights: parseLines(acf.highlights),
+    syllabus: parseSyllabus(acf.syllabus),
+    careerOpportunities: parseLines(acf.career_opportunities),
 
-    syllabus: Array.isArray(acf.syllabus) ? acf.syllabus : [],
-
-    careerOpportunities: Array.isArray(acf.career_opportunities)
-      ? acf.career_opportunities
-      : [],
-
-    wpGallery: extractGalleryMedia(post.content?.rendered),
+    // Additional content
+    faq: parseFaq(acf.faq),
+    testimonials: parseTestimonials(acf.testimonials),
 
     fromWordPress: true,
   };

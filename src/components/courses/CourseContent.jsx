@@ -10,7 +10,7 @@ import {
 import { t, language } from "../../i18n/index.js";
 import { getCourseContent } from "../../data/course-content.js";
 
-import "./CourseContent.css";
+// import "./CourseContent.css";
 
 const isVideoItem = (item) =>
   item?.type === "video" || /\.(mp4|webm|ogg)$/i.test(item?.src || "");
