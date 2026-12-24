@@ -114,7 +114,7 @@ export default function CourseQuickModal({ program, onClose }) {
             </div>
           </div>
 
-          {program.highlights && (
+          {program.highlights?.length > 0 && (
             <div className="modal-section-block">
               <h4 className="modal-section-title">
                  {t("أبرز المهارات التي ستتقنها:")} </h4>
@@ -129,7 +129,7 @@ export default function CourseQuickModal({ program, onClose }) {
             </div>
           )}
 
-          {program.syllabus && (
+          {program.syllabus?.length > 0 && (
             <div className="modal-section-block">
               <h4 className="modal-section-title"> {t("محاور المنهاج التدريبي:")} </h4>
               <div className="modal-syllabus-list">

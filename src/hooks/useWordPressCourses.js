@@ -49,8 +49,8 @@ export default function useWordPressCourses() {
         cachedWpCourses = courses;
         if (active) setWpCourses(courses);
       })
-      .catch(() => {
-        // Silently fall back to static courses if WordPress is unreachable
+      .catch((error) => {
+        console.error("[WP Courses] Fetch failed:", error);
       })
       .finally(() => clearTimeout(timeout));
 
@@ -61,8 +61,5 @@ export default function useWordPressCourses() {
     };
   }, []);
 
-  return useMemo(
-    () => mergeCourses(staticPrograms, wpCourses),
-    [wpCourses],
-  );
+  return useMemo(() => mergeCourses(staticPrograms, wpCourses), [wpCourses]);
 }

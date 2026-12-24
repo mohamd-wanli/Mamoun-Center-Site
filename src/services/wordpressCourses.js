@@ -59,39 +59,64 @@ const VALID_CATEGORIES = new Map([
 function mapWordPressCourse(post, index) {
   const media = post._embedded?.["wp:featuredmedia"]?.[0];
   const acf = post.acf || {};
+  const fullContent = plainText(post.content?.rendered);
+  const slug = post.slug || `wp-course-${post.id}`;
+
   const categoryId = VALID_CATEGORIES.has(acf.category_id)
     ? acf.category_id
     : "tech";
+
   const summary =
     plainText(post.excerpt?.rendered) || plainText(post.content?.rendered);
 
+  const hours = acf.hours || t("ساعات مرنة");
+
   return {
     id: `wp-${post.id}`,
-    slug: post.slug || `wp-course-${post.id}`,
+    slug,
+    fullContent,
+
+    // React course detail route
+    path: `/courses/${slug}`,
+
     categoryId,
     categoryLabel: VALID_CATEGORIES.get(categoryId),
     department: acf.department || VALID_CATEGORIES.get(categoryId),
+
     badge: acf.badge || t("دورة تدريبية"),
+
     title:
       plainText(post.title?.rendered) || `${t("دورة تدريبية")} ${index + 1}`,
+
     subtitle: acf.subtitle || "",
+
     description: summary.length > 260 ? `${summary.slice(0, 257)}…` : summary,
+
     image: publicUrl(media?.source_url),
-    hours: acf.hours || t("ساعات مرنة"),
+
+    duration: acf.duration || hours,
+    hours,
     level: acf.level || t("متعدد المستويات"),
     certificate: acf.certificate || t("شهادة معتمدة من المركز"),
+
     practicalPercentage: acf.practical_percentage || "100%",
+
     rating: Number(acf.rating) || 4.8,
+    reviewsCount: Number(acf.reviews_count) || 0,
+
     highlights: Array.isArray(acf.highlights) ? acf.highlights : [],
+
     syllabus: Array.isArray(acf.syllabus) ? acf.syllabus : [],
+
     careerOpportunities: Array.isArray(acf.career_opportunities)
       ? acf.career_opportunities
       : [],
+
     wpGallery: extractGalleryMedia(post.content?.rendered),
+
     fromWordPress: true,
   };
 }
-
 export async function fetchWordPressCourses({
   siteUrl,
   categorySlug = "courses",
@@ -108,6 +133,7 @@ export async function fetchWordPressCourses({
   async function request(resource, params = {}) {
     const url = new URL(resource, root);
     url.search = new URLSearchParams(params).toString();
+    console.log("[WP Courses] Requesting:", url.href);
     const response = await fetch(url, {
       signal,
       cache: "no-store",
@@ -118,6 +144,7 @@ export async function fetchWordPressCourses({
       throw new Error(`WordPress request failed (${response.status})`);
     }
     const result = await response.json();
+    console.log("[WP Courses] Response:", resource, result);
     if (!Array.isArray(result)) {
       throw new Error("Unexpected WordPress response");
     }
@@ -125,44 +152,21 @@ export async function fetchWordPressCourses({
   }
 
   // 1. Prefer a dedicated "courses" Custom Post Type if registered in WordPress
-  // 1. Try the dedicated Courses Custom Post Type
-  let cptPosts = [];
+  // Courses category ID verified in WordPress
+  const categoryId = "116";
 
-  try {
-    cptPosts = await request("courses", {
-      status: "publish",
-      per_page: "100",
-      _embed: "wp:featuredmedia",
-    });
-  } catch {
-    // CPT endpoint unavailable; continue to regular WordPress Posts
-  }
-
-  const publishedCptPosts = cptPosts.filter(
-    (post) => post.status === "publish",
-  );
-
-  // Use the CPT only if it actually contains published courses
-  if (publishedCptPosts.length > 0) {
-    return publishedCptPosts.map(mapWordPressCourse);
-  }
-
-  // 2. Fall back to regular WordPress Posts
-  const categories = await request("categories", {
-    slug: categorySlug,
-    per_page: "1",
-  });
-
-  if (!categories.length) return [];
+  console.log("[WP Courses] Fetching posts from category:", categoryId);
 
   const posts = await request("posts", {
-    categories: String(categories[0].id),
+    categories: categoryId,
     status: "publish",
     per_page: "100",
     orderby: "date",
     order: "desc",
     _embed: "wp:featuredmedia",
   });
+
+  console.log("[WP Courses] Retrieved posts:", posts);
 
   return posts
     .filter((post) => post.status === "publish")
