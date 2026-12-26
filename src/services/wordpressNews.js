@@ -9,6 +9,16 @@ function plainText(html = "") {
   return (document.body.textContent || "").replace(/\s+/g, " ").trim();
 }
 
+function cleanExcerpt(text = "") {
+  return text
+    .replace(
+      /(?:\s*(?:…|\.{2,}|\[\s*(?:…|\.{2,})\s*\]))?\s*(?:اقرأ أكثر|إقرأ أكثر|اقرأ المزيد|قراءة المزيد|Read more|Continue reading)\s*[»←→]*\s*$/i,
+      "",
+    )
+    .replace(/\s*\[\s*(?:…|\.{2,})\s*\]\s*$/, "")
+    .trim();
+}
+
 function publicUrl(value) {
   try {
     const url = new URL(value);
@@ -64,7 +74,7 @@ export async function fetchWordPressNews({
     .filter((post) => post.status === "publish")
     .map((post) => {
       const media = post._embedded?.["wp:featuredmedia"]?.[0];
-      const summary = plainText(post.excerpt?.rendered);
+      const summary = cleanExcerpt(plainText(post.excerpt?.rendered));
       return {
         id: post.id,
         title: plainText(post.title?.rendered) || t("أخبار المركز"),

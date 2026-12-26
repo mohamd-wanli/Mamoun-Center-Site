@@ -8,6 +8,16 @@ function plainText(html = "") {
   return (doc.body.textContent || "").replace(/\s+/g, " ").trim();
 }
 
+function cleanExcerpt(text = "") {
+  return text
+    .replace(
+      /(?:\s*(?:…|\.{2,}|\[\s*(?:…|\.{2,})\s*\]))?\s*(?:اقرأ أكثر|إقرأ أكثر|اقرأ المزيد|قراءة المزيد|Read more|Continue reading)\s*[»←→]*\s*$/i,
+      "",
+    )
+    .replace(/\s*\[\s*(?:…|\.{2,})\s*\]\s*$/, "")
+    .trim();
+}
+
 function publicUrl(value) {
   try {
     const url = new URL(value);
@@ -140,8 +150,9 @@ function mapWordPressCourse(post, index) {
     ? acf.category_id
     : "tech";
 
-  const summary =
-    plainText(post.excerpt?.rendered) || plainText(post.content?.rendered);
+  const summary = cleanExcerpt(
+    plainText(post.excerpt?.rendered) || plainText(post.content?.rendered),
+  );
 
   const fullContent = plainText(post.content?.rendered);
 

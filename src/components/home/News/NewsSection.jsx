@@ -23,9 +23,9 @@ function NewsCard({ story, featured = false }) {
         </div>
         <h3 dir="auto">{story.title}</h3>
         <p dir="auto">{story.summary}</p>
-        {story.path && (/^https?:\/\//i.test(story.path)
+        {/* {story.path && (/^https?:\/\//i.test(story.path)
           ? <a className="news-read-link" href={story.path} aria-label={t("اقرأ المزيد: {{value0}}", { value0: story.title })}> {t("اقرأ المزيد")} </a>
-          : <Link className="news-read-link" to={story.path} aria-label={t("اقرأ المزيد: {{value0}}", { value0: story.title })}> {t("اقرأ المزيد")} </Link>)}
+          : <Link className="news-read-link" to={story.path} aria-label={t("اقرأ المزيد: {{value0}}", { value0: story.title })}> {t("اقرأ المزيد")} </Link>)} */}
       </div>
     </article>
   );
